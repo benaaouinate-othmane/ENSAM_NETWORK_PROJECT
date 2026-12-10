@@ -97,6 +97,8 @@ flowchart LR
     SW ---|Gi1/2| V60
 ```
 
+<img width="1732" height="772" alt="image" src="https://github.com/user-attachments/assets/d03a94ad-e9e9-46ba-9189-5ae6acd79eba" />
+
 ### 2.2 Physical Cabling Matrix
 
 | Link | Source Device & Port | Destination Device & Port | Subnet / Type |
